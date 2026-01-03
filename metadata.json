@@ -1,0 +1,8 @@
+{
+  "name": "Copy of EndoExpert AI Health Advisor",
+  "description": "A specialized AI assistant for elderly users, focused on endocrinology and health monitoring using real-time voice interaction.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
